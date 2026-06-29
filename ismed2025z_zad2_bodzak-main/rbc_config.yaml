@@ -1,0 +1,6 @@
+
+path: /Users/chris/Programing/AlicjaZadanka/ismed2025z_zad2_bodzak/datasets/rbc_only
+train: images/train
+val: images/val
+names:
+  0: RBC
